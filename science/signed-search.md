@@ -65,7 +65,7 @@ From the uniform four-baseline initial state, the marked baseline initially has 
 p=\frac{|z-1|^2}{16}\ge\frac{1}{16}.
 ```
 
-On the null no witness or cavity is populated. Eighteen independent one-step trials give marked-case success at least $`1-(15/16)^{18}>2/3`$; return none if no witness/cavity is seen. This finite guarantee uses at most 90 forwards and 18 inverses.
+On the null no witness or cavity is populated. Eighteen independent one-step trials give marked-case success at least $`1-(15/16)^{18}\gt2/3`$; return none if no witness/cavity is seen. This finite guarantee uses at most 90 forwards and 18 inverses.
 
 ## 4. Linear arrays give larger exact groups
 
@@ -84,7 +84,7 @@ Extend $`L`$ to obtain larger power-of-two group sizes; a larger linear space pr
 
 ## 5. Fixed-sweep obstruction, not a general converse
 
-For a translation schedule with $`m>1`$ forward offsets and one inverse at zero, use the sign vector
+For a translation schedule with $`m\gt1`$ forward offsets and one inverse at zero, use the sign vector
 
 ```math
 v(a)=(1,\chi_{\{1\}}(a),\ldots,\chi_{\{n\}}(a))^T.
@@ -106,7 +106,7 @@ K=\sum_{j=1}^m v(a_j)v(a_j)^T-v(y)v(y)^T.
 
 Assume the inverse cavity anchors cover every candidate and each group's baseline list probes its active candidates. These are architectural hypotheses, not consequences of general query access.
 
-For $`m<n`$, $`\mathrm{rank}(K)\le m+1<n+1`$. The sign vectors span the full space, so some inverse anchor has sign vector outside the range of $`K`$. Positive semidefiniteness of $`K+v(y)v(y)^T`$ at that anchor implies $`K`$ is positive semidefinite: otherwise adjust a negative-form vector of $`K`$ by a kernel vector to make it orthogonal to $`v(y)`$, retaining a negative form for the purported positive matrix. Thus $`r=\mathrm{rank}(K)\le m-1`$, since this rank-one update increases rank by one.
+For $`m\lt n`$, $`\mathrm{rank}(K)\le m+1\lt n+1`$. The sign vectors span the full space, so some inverse anchor has sign vector outside the range of $`K`$. Positive semidefiniteness of $`K+v(y)v(y)^T`$ at that anchor implies $`K`$ is positive semidefinite: otherwise adjust a negative-form vector of $`K`$ by a kernel vector to make it orthogonal to $`v(y)`$, retaining a negative form for the purported positive matrix. Thus $`r=\mathrm{rank}(K)\le m-1`$, since this rank-one update increases rank by one.
 
 Let $`P`$ project onto the kernel of $`K`$. For every list,
 
@@ -125,7 +125,7 @@ The obstruction is bypassed in the sister's [randomized regrouping construction]
 Write the degree-two phase in Boolean coordinates, modulo the unobservable constant:
 
 ```math
-h(a)-h(0)=\sum_i\ell_i a_i+\sum_{i<j}q_{ij}a_i a_j.
+h(a)-h(0)=\sum_i\ell_i a_i+\sum_{i\lt j}q_{ij}a_i a_j.
 ```
 
 Let $`\phi_i=h(e_i)-h(0)`$ and $`\phi_{ij}=h(e_i+e_j)-h(0)`$ modulo $`2\pi`$. The coefficients are $`\ell_i=\phi_i`$ and $`q_{ij}=\phi_{ij}-\phi_i-\phi_j`$ modulo $`2\pi`$. One forward call realizes the controlled relative phase at a specified address by routing to that address or zero with activation zero in both branches. The mark never affects calibration. Integer powers in phase estimation require their full count of paid forwards.
