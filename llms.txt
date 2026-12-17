@@ -1,0 +1,22 @@
+# Forward-Only Oracle Phase Cleaning
+
+> Query-model exact and constant-small-half-diamond-error cleaning of unknown static low-degree diagonal phase on a supplied Boolean oracle, using forward calls only.
+
+## Scientific statements and proofs
+
+- [README](README.md): main theorem, exact examples and limitations
+- [Model](science/model.md): input/output, assumptions, charged resources
+- [Construction](science/construction.md): character cancellation, BCH-style translations
+- [Converse](science/converse.md): arbitrary adaptive controls, Fourier fibers, tagged Choi test, moment rank
+- [Exact fibers](science/exact-fibers.md): exact query characterization and endpoints
+- [Topology](science/topology.md): graph coloring and the four-bit instance
+- [Interpretation](science/interpretation.md): physical scope and open questions
+- [Related work](references/RELATED_WORK.md): comparisons and attribution
+
+## Reproducibility and learning
+
+- [Verification](verification/README.md): run commands and finite scope of checks
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): educational anchor
+- [Learning milestones](learning/MILESTONES.md): intrinsic sequence
+
+No claim of hardware speedup or novelty priority follows merely from the query theorem. Finite tests are not substitutes for general proofs.
