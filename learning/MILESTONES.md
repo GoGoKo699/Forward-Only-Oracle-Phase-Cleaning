@@ -138,7 +138,7 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** Angular averaging is mathematical bookkeeping under a uniform guarantee, not physical randomization.
 
-**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 18–21); [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 1.2.2; bridge supplies Fourier step).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 21, 26); [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 1.2.2; bridge supplies Fourier step).
 
 ### M11 Binary codes and translation subspaces
 
@@ -224,7 +224,7 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** The lower bound is not restricted to algorithms explicitly choosing classical translation schedules.
 
-**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 18–21); [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.2).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 21, 26); [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.2).
 
 ### M18 Moment fibers and address support
 
@@ -272,7 +272,7 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** This tests coherence invisible to simple basis correctness checks.
 
-**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 26); [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.1.3, 3.1.1, 3.3.3).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 21, 23); [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.1.3, 3.1.1, 3.3.3).
 
 ### M22 A robust missing-frequency estimate
 
@@ -320,7 +320,7 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** The unrestricted converse and explicit efficient circuit constrain the same resource.
 
-**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 26); [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 3.3.3).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 21, 23); [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 3.3.3).
 
 ### M26 Tight equality and orthogonal arrays
 
@@ -356,7 +356,7 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** Identify which proof premise changes under increased oracle control or decreased phase uncertainty. Distinguish the finite-alphabet minimum of two query scales from uncharged rounding of continuous phase coefficients.
 
-**Canonical sources.** [Finite-alphabet theorem](../science/exact-fibers.md); [signed search](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 23); [access comparison](../science/interpretation.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.3, 3.3.3).
+**Canonical sources.** [Finite-alphabet theorem](../science/exact-fibers.md); [signed search](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 18–20); [access comparison](../science/interpretation.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.3, 3.3.3).
 
 ### M29 Charged calibration and randomized search
 
@@ -368,7 +368,7 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** Contrast a moment-rank obstruction for a deterministic sweep with a directional product lower bound for arbitrary search; see why the former cannot prove the latter.
 
-**Canonical sources.** [Signed-search calibration](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 18–21, 23, 26); [sister proof](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/main/science/random_regrouping.md). See also [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md).
+**Canonical sources.** [Signed-search calibration](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 18–21, 23); [sister proof](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/main/science/random_regrouping.md). See also [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md).
 
 ### M30 The complete resource story
 
@@ -380,5 +380,5 @@ The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Al
 
 **Conceptual connection.** Distinguish supplied-query complexity from an end-to-end hardware claim; identify assumptions that would require further research.
 
-**Canonical sources.** [Science](../science/interpretation.md); [Signed-search account](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 4, 26); supporting [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.1–2.2.3, 3.3.2–3.3.3).
+**Canonical sources.** [Science](../science/interpretation.md); [Signed-search account](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 4, 21, 23, 26); supporting [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.1–2.2.3, 3.3.2–3.3.3).
 

@@ -6,10 +6,11 @@ Andrew M. Childs, *Lecture Notes on Quantum Algorithms*, version dated **17 Apri
 
 | Childs sections | Project use |
 | --- | --- |
-| 1, 4 | Quantum queries and search: distinguish physical operations from known routing, and channel simulation from a specific search task. |
-| 18–21 | Fourier and phase-estimation techniques. Connect Walsh frequencies to query-history moments and forward calibration at specified addresses. |
-| 23 | Quantum walks: the sister's grouped cavity walk, stationary marked mode and small-overlap amplification. |
-| 26 | Query lower-bound thinking: decide precisely which model and target each converse constrains. |
+| 1 | Preliminaries: states, unitary operations and measurements underlying physical queries and known routing. |
+| 4 | Abelian quantum Fourier transform and phase estimation: relative phases, forward calibration and Fourier-frequency methods. |
+| 18–20 | Discrete-time walks, unstructured search and walk search: the sister's grouped cavity walk, stationary marked mode and amplification. |
+| 21, 23 | Query complexity and polynomial/adversary methods: distinguish lower bounds on a channel from those on a specific search task. |
+| 26 | Compressed oracle: context for recording query histories. The static continuous Fourier-moment fibers here are a different model. |
 
 The [30 intrinsic milestones](MILESTONES.md) form one project-specific reading route. The exact covering-fiber theorem, robust rank converse and signed-moment/search connection are developed in the scientific pages here and in the sister account.
 
