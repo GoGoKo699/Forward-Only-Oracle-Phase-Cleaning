@@ -4,7 +4,7 @@ This lower bound is about compiling a **channel** for the caller's arbitrary inp
 
 ## Statement
 
-Let $`1\le d\le n`$ and define the binary moment dimension
+Let $`0\le d\le n`$ and define the binary moment dimension
 
 ```math
 B_d(n)=\begin{cases}
@@ -133,7 +133,7 @@ All these matrix entries are available because the symmetric difference has size
 ```math
 B\frac{|R(\nu)|}{N}
 \le\mathbb E_z\|\Pi_\nu v(z)\|^2
-=\operatorname{tr}\Pi_\nu\le T.
+=\mathrm{tr}\Pi_\nu\le T.
 ```
 
 For odd degree $`d=2k+1`$, write $`z=(w,b)`$ where $`b\in\{0,1\}`$ is the last address bit. Split the features of degree at most $`k`$ on the other $`n-1`$ bits into two disjoint blocks, taking
@@ -166,11 +166,7 @@ Rearranging proves the claimed robust converse. This proof uses an explicit tagg
 
 ## 4. Exact moment-fiber characterization
 
-At $`\delta=0`$, the nonnegative Fourier mass inequality and nonzero total mass imply that at least one realizable frequency has $`R(\nu)=\{0,1\}^n`$. This proves the necessity of a covering fiber for an arbitrary exact compiler. Its histories all have length $`L=\nu_\varnothing\le T`$.
-
-Conversely, given one covering fiber of length $`L`$, for each address $`x`$ choose a known history $`H_x`$ in that fiber containing $`x`$. Reorder it so that its first address is $`x`$; the moments do not change. On a superposition of logical addresses, use the first call on the caller's answer, then coherently compute the successive chosen addresses of $`H_x`$ into a scratch port, call with the reusable answer state $`|+\rangle`$, and uncompute that address lookup at each step. Every branch acquires the same phase $`e^{i\langle\nu,\theta\rangle}`$ while only the first call modifies the caller's answer. The lookup and dummy register return to input-independent states. This realizes the clean channel with $`L`$ calls.
-
-The exact optimum is consequently the minimum length of a single covering moment fiber. A covering fiber need not contain a translation design. Its generic reversible lookup may be exponentially expensive; the efficient code construction has a separate known-gate accounting. At full degree $`d=n`$, all Walsh moments determine the address histogram uniquely by inversion. Hence a covering fiber has at least $`N`$ visits. The same observation bounds $`|R(\nu)|\le T`$ in the robust proof, giving $`T\ge N(1-5\delta)/(1-\delta)`$.
+At $`\delta=0`$, the nonnegative Fourier mass inequality and nonzero total mass imply that some realizable frequency has $`R(\nu)=\{0,1\}^n`$. Its histories all have length $`L=\nu_\varnothing\le T`$. This is the necessity of a covering moment fiber. The reverse, constructive implication, the exact extremal cases, and the finite-alphabet extension are developed in [Exact moment fibers](exact-fibers.md).
 
 ## Scope
 
