@@ -101,9 +101,7 @@ Its average outer product over the eight equally weighted addresses is the ident
 A known intermediate operation may mix the address with other registers; it need not be a translation. Expanding each forward call into computational-address components resolves an arbitrary purified protocol into histories. Each active query contributes one phase. The product of all phase scalars in a history depends only on integer sums
 
 ```math
-\nu_S=\sum_t\chi_S(x_t),
-qquad
-e^{i\sum_S\theta_S\nu_S}.
+\nu_S=\sum_t\chi_S(x_t),\qquad e^{i\sum_S\theta_S\nu_S}.
 ```
 
 Histories with the same vector $`\nu`$ interfere. Histories with different vectors occupy different Fourier frequencies in the unknown coefficients. Integrating over a full period of each continuous unknown angle separates these frequencies by ordinary orthogonality of integer exponentials; the finite sum makes this an exact algebraic operation. It is a proof device, not a physical randomization or assumption that the laboratory phases vary.
