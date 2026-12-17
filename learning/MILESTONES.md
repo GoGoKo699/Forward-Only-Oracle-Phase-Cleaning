@@ -1,8 +1,8 @@
 # Project understanding map: 30 milestones
 
-This project-defined map gives exactly **30 milestones**, for any reader or LLM, independently of individual study progress. **12 background/preliminaries milestones** develop the coherent oracle model, channel distance, characters, matrix ranges, and proof prerequisites. **18 narrative/innovation milestones** link the constructive circuit, exact and robust converse, finite equality, sparse phase topology, and resource interpretation. The narrative has more room because these mechanisms must be connected into one scientific story.
+This project-defined map gives exactly **30 milestones**, for any reader or LLM, independently of individual study progress. **12 background/preliminaries milestones** develop the coherent oracle model, channel distance, characters, matrix ranges, and proof prerequisites. **18 narrative/innovation milestones** link the constructive circuit, exact and robust converse, finite equality, sparse phase topology, and the signed-search sister connection. The narrative has more room because these mechanisms must be connected into one scientific story.
 
-The single educational anchor is John Watrous's *The Theory of Quantum Information* (2018); the [Watrous bridge](WATROUS_BRIDGE.md) verifies its edition, maps its sections, develops the missing project-specific steps, and includes a worked three-bit example. The scientific pages are authoritative for exact statements and proofs.
+The shared educational anchor is Andrew M. Childs's *Lecture Notes on Quantum Algorithms* (17 April 2025); the [Childs bridge](CHILDS_BRIDGE.md) maps its relevant sections and the sister connection. John Watrous's *The Theory of Quantum Information* (2018) remains a supporting channel reference with its [Watrous bridge](WATROUS_BRIDGE.md) and worked example. The scientific pages are authoritative for exact statements and proofs.
 
 ## Route through the project
 
@@ -14,8 +14,8 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 | Narrative/innovation | M13–M16 | Explicit translation circuit and resource accounting |
 | Narrative/innovation | M17–M20 | Fourier histories and exact covering fibers |
 | Narrative/innovation | M21–M25 | Coherent error witness, robust coverage, moment rank, matched law |
-| Narrative/innovation | M26–M28 | Equality, graph topology and changed access models |
-| Narrative/innovation | M29–M30 | Attribution, verification and integrated interpretation |
+| Narrative/innovation | M26–M28 | Equality, graph topology and signed-sweep access |
+| Narrative/innovation | M29–M30 | Calibrated randomized search, verification and integrated interpretation |
 
 
 ## Phase I: background/preliminaries
@@ -30,7 +30,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** A query must act coherently on an address rather than reveal it by measurement.
 
-**Canonical sources.** [Science](../science/model.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.1.2).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 1); [Science](../science/model.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.1.2).
 
 ### M02 The clean Boolean oracle
 
@@ -138,7 +138,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** Angular averaging is mathematical bookkeeping under a uniform guarantee, not physical randomization.
 
-**Canonical sources.** [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 1.2.2; bridge supplies Fourier step).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 21, 26); [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 1.2.2; bridge supplies Fourier step).
 
 ### M11 Binary codes and translation subspaces
 
@@ -162,7 +162,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** Separate query count and added gates from physical synthesis of the supplied oracle.
 
-**Canonical sources.** [Science](../science/model.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.1–2.2.3, 3.3.3).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 4); [Science](../science/model.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.1–2.2.3, 3.3.3).
 
 ## Phase II: narrative/innovation
 
@@ -224,7 +224,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** The lower bound is not restricted to algorithms explicitly choosing classical translation schedules.
 
-**Canonical sources.** [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.2).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 21, 26); [Science](../science/exact-fibers.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.2).
 
 ### M18 Moment fibers and address support
 
@@ -272,7 +272,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** This tests coherence invisible to simple basis correctness checks.
 
-**Canonical sources.** [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.1.3, 3.1.1, 3.3.3).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 21, 23); [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.1.3, 3.1.1, 3.3.3).
 
 ### M22 A robust missing-frequency estimate
 
@@ -320,7 +320,7 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Conceptual connection.** The unrestricted converse and explicit efficient circuit constrain the same resource.
 
-**Canonical sources.** [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 3.3.3).
+**Canonical sources.** [Childs bridge](CHILDS_BRIDGE.md) (Childs 21, 23); [Science](../science/converse.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 3.3.3).
 
 ### M26 Tight equality and orthogonal arrays
 
@@ -346,39 +346,39 @@ The single educational anchor is John Watrous's *The Theory of Quantum Informati
 
 **Canonical sources.** [Science](../science/topology.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 1.1.1–1.1.2).
 
-### M28 Changed phase or oracle access
+### M28 Changed access and signed phase moments
 
 **Central question.** Which altered assumptions invalidate or specialize the comparison?
 
-**Understanding target.** Distinguish continuous static coefficients, equal-angle finite alphabets permitting frequency aliasing, inverse access and per-call drift. Explain the exact repetition upper bound and parity-sharp no-alias threshold r=q/gcd(q,2), and the two-call forward-and-inverse cancellation.
+**Understanding target.** Distinguish continuous static coefficients, equal-angle finite alphabets permitting frequency aliasing, inverse access and per-call drift. Explain the exact repetition upper bound and no-alias threshold. For the sister search, reproduce the five-forward/one-inverse signed moment identity and four-anchor active-slot coverage, and distinguish exact cancellation from the fixed-sweep-only rank obstruction.
 
 **Prerequisites.** M12, M13, M17, M25.
 
 **Conceptual connection.** Identify which proof premise changes under increased oracle control or decreased phase uncertainty. Distinguish the finite-alphabet minimum of two query scales from uncharged rounding of continuous phase coefficients.
 
-**Canonical sources.** [Finite-alphabet theorem](../science/exact-fibers.md); [access comparison](../science/interpretation.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.3, 3.3.3).
+**Canonical sources.** [Finite-alphabet theorem](../science/exact-fibers.md); [signed search](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 18–20); [access comparison](../science/interpretation.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.3, 3.3.3).
 
-### M29 Attribution and finite verification
+### M29 Charged calibration and randomized search
 
-**Central question.** What is inherited and what do checks actually establish?
+**Central question.** Why can approximate calibration help search even though it does not implement a uniformly accurate channel?
 
-**Understanding target.** Separate known coding schedules and channel methods from the adaptive covering theorem, robust rank converse and graph criterion. Distinguish finite checks from proofs.
+**Understanding target.** Derive the Boolean-coordinate calibration from singleton and pair relative phases, its hard forward-query cost and residual guarantee. Identify independent regrouping and persistent resonance transport as the sister mechanism controlling mean error rather than uniformly cleaning every call. Distinguish finite checks from the analytical proof and credit the separate contributions.
 
 **Prerequisites.** M16, M20, M25–M28.
 
-**Conceptual connection.** Do not turn finite verification into a universal theorem, or routine reuse into a claimed new design theory.
+**Conceptual connection.** Contrast a moment-rank obstruction for a deterministic sweep with a directional product lower bound for arbitrary search; see why the former cannot prove the latter.
 
-**Canonical sources.** [Science](../science/interpretation.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 1.1.2–1.1.3, 2.2.1–2.2.3). See also [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md).
+**Canonical sources.** [Signed-search calibration](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 4, 18–21, 23); [sister proof](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/main/science/random_regrouping.md). See also [related work](../references/RELATED_WORK.md) and [verification](../verification/README.md).
 
 ### M30 The complete resource story
 
 **Central question.** What can a user of stable imperfect queries now establish?
 
-**Understanding target.** Unify the model, exact circuit, arbitrary-protocol lower bound, fixed-error law, finite characterization and graph-topology consequence, with all limitations.
+**Understanding target.** Unify the model, exact circuit, arbitrary-protocol lower bound, fixed-error law, finite characterization and graph-topology consequence. Contrast these with the joint bounded-error search theorem and its separate charged directional frontier, preserving inherited and new result ownership.
 
 **Prerequisites.** M12, M16, M20, M25–M29.
 
 **Conceptual connection.** Distinguish supplied-query complexity from an end-to-end hardware claim; identify assumptions that would require further research.
 
-**Canonical sources.** [Science](../science/interpretation.md); [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.1–2.2.3, 3.3.2–3.3.3).
+**Canonical sources.** [Science](../science/interpretation.md); [Signed-search account](../science/signed-search.md); [Childs bridge](CHILDS_BRIDGE.md) (Childs 1, 4, 21, 23, 26); supporting [Watrous bridge](WATROUS_BRIDGE.md) (Watrous 2.2.1–2.2.3, 3.3.2–3.3.3).
 

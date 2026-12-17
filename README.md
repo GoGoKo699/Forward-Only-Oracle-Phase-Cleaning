@@ -42,6 +42,20 @@ The unrestricted exact optimum equals the minimum length of a **covering moment 
 
 These results distinguish the combinatorial cost of phase removal from the ideal cost of the underlying Boolean query.
 
+## Sister result: search without a universal cleaner
+
+[Phase-Uncertain-Search-Tradeoff](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff) asks for a classical marked address or none, with an unknown fixed marking phase separated from identity and a separate unknown static quadratic Walsh nuisance. Search succeeds with probability at least 2/3 for every marked phase with argument in [π/3, 5π/3] and every promised nuisance function. Both directions are supplied and every physical query, including dummy routing and calibration, is charged.
+
+A signed phase-moment sweep transfers the array mechanism to the grouped cavity walk: at four address bits, five forwards and one inverse cancel every nonconstant nuisance term exactly. The general signed array gives $`F=O(\sqrt{Nn})`$ and $`I=O(\sqrt{N/n})`$. Short exact fixed sweeps are obstructed by moment rank, but that obstruction is not a search lower bound.
+
+Coarse forward calibration followed by the sister's randomized resonance transport instead attains
+
+```math
+F=O(\sqrt N\,n^{1/4}),\qquad I=O(\sqrt N/n^{1/4}),\qquad N=2^n.
+```
+
+The full directional product frontier remains $`(F+1)(I+1)=\Theta(N)`$. See [signed moments and calibration](science/signed-search.md) and the [sister amplification proof](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/main/science/random_regrouping.md). This bounded-error search result does not alter the forward-only clean-channel theorem above: its task, supplied directions, and form of error control are different.
+
 ## Science and verification
 
 - [Model and resource accounting](science/model.md)
@@ -49,6 +63,7 @@ These results distinguish the combinatorial cost of phase removal from the ideal
 - [Unrestricted exact and robust converse](science/converse.md)
 - [Exact moment-fiber characterization and endpoints](science/exact-fibers.md)
 - [Graph topology and finite exact optimum](science/topology.md)
+- [Signed search moments and coarse calibration](science/signed-search.md)
 - [Interpretation, limitations and open questions](science/interpretation.md)
 - [Related work](references/RELATED_WORK.md) and [bibliography](references/references.bib)
 - [Verification](verification/README.md) — independent finite arithmetic, enumeration and coherent circuit tests
@@ -57,7 +72,7 @@ The asymptotic result is a query-model statement; it does not supply an implemen
 
 ## Learning
 
-The [Watrous bridge](learning/WATROUS_BRIDGE.md) connects the argument to quantum channels, isometries, completely bounded trace norm and distinguishability. The [30 intrinsic milestones](learning/MILESTONES.md) develop the required concepts from basic linear algebra through the proof and independent exercises.
+The [Childs bridge](learning/CHILDS_BRIDGE.md) is the shared educational anchor on query algorithms, Fourier methods, phase estimation and search. The [supporting Watrous bridge](learning/WATROUS_BRIDGE.md) develops the channel and reference-system foundations. The [30 intrinsic milestones](learning/MILESTONES.md) develop the required concepts from basic linear algebra through the proof and independent exercises.
 
 ## Purpose
 

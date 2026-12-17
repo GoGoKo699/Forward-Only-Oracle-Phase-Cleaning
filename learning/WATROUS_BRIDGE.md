@@ -2,7 +2,7 @@
 
 A coherent Boolean oracle is meant to add a bit to an answer register while leaving the address intact. A systematic but unknown phase on the address does not change the answer returned on a basis-state query. It can nevertheless destroy interference when the address is in superposition. This project asks how many forward uses of that same physical oracle are necessary and sufficient to remove the phase, without knowing the Boolean function or the phase coefficients.
 
-## Single educational anchor
+## Supporting channel reference
 
 **John Watrous, _The Theory of Quantum Information_, Cambridge University Press, 2018.** Section references here use the author's January 2018 prepublication manuscript. The book appeared in April 2018. See the [author's book page](https://cs.uwaterloo.ca/~watrous/TQI/) and [manuscript contents](https://cs.uwaterloo.ca/~watrous/TQI/TQI.frontmatter.pdf). These materials are linked rather than redistributed.
 
@@ -16,7 +16,7 @@ A coherent Boolean oracle is meant to add a bit to an answer register while leav
 | [Section 3.1.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | How trace distance controls the change in probability of a measurement event. |
 | [Sections 3.3.2–3.3.3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Completely bounded trace norm and distances between channels; the project uses half this norm as its error convention. |
 
-Watrous supplies the state, channel, dilation and distance foundations. This bridge supplies the connection to Walsh characters, stable phase cancellation, coding-theory schedules and Fourier-frequency fibers. The [30-milestone map](MILESTONES.md) organizes these ingredients in the order needed to understand the actual contribution. The [scientific model](../science/model.md) and connected proof files are authoritative for theorem scope.
+The [Childs bridge](CHILDS_BRIDGE.md) is the shared educational anchor for this project and its sister search result. Watrous supplies the supporting state, channel, dilation and distance foundations. This bridge supplies the connection to Walsh characters, stable phase cancellation, coding-theory schedules and Fourier-frequency fibers. The [30-milestone map](MILESTONES.md) organizes these ingredients in the order needed to understand the actual contribution. The [scientific model](../science/model.md) and connected proof files are authoritative for theorem scope.
 
 ## Notation and conventions
 
