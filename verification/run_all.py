@@ -18,6 +18,7 @@ def main():
     jobs = [
         ("verify_phase_cleaning.py",),
         ("verify_exact_bounds.py",),
+        ("verify_signed_search.py",),
         ("verify_phase_cleaning_fibers.py", "-n", "4", "-d", "2",
          "-T", "5", "--expect", "none", "--maxcoverage", "9"),
         ("verify_phase_cleaning_fibers.py", "-n", "4", "-d", "2",

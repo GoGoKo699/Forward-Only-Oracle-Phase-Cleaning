@@ -47,6 +47,10 @@ The following comparisons refer to the stated scientific sources, not merely sim
 | [Phase Uncertain Search Tradeoff](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/c86ed63a4393182563e294326f7dbed0d9c1504c/science/model.md) | A fixed unknown phase marks one address; forward/inverse query costs govern finding that address. The output is a classical search result. It does not clean an independent arbitrary Boolean function corrupted by a known support of unknown phase coefficients. |
 | [Forward Only Trace Estimation](https://github.com/GoGoKo699/Forward-Only-Trace-Estimation/blob/21c0bd1643bba662f6200ead80e7a5245707fcb1/README.md) | Uses ordinary forward calls without a free controlled version or inverse to estimate a spectral statistic. The target is trace magnitude, not a clean channel, and its exterior-state construction does not supply phase cleaning. |
 
+## Joint search result
+
+The [Phase-Uncertain-Search-Tradeoff](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff) sister extension combines the signed degree-two phase moments and coarse relative-phase calibration from [our joint account](../science/signed-search.md) with its own grouped resonant cavity walk, local mode transport and randomized amplification. The resulting classical search task retains the clean-oracle directional product frontier even with unknown static quadratic nuisance. This does not improve or weaken the separate forward-only, arbitrary-input Boolean channel-cleaning theorem. All directional and calibration costs are charged.
+
 ## What remains distinct
 
 The result is the **unrestricted channel-cleaning statement**: a matching degree-dependent query order at small constant uniform half-diamond error, an exact moment-fiber characterization, and exact tight-case and four-query graph consequences. Its efficient achieving schedule relies on inherited coding and decoupling ideas. The theory does not establish a general physical fault-tolerance threshold or an optimal cost for any particular downstream algorithm. Those questions need separate noise, access and resource models.

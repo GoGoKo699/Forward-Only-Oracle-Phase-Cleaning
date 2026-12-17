@@ -10,13 +10,16 @@
 - [Converse](science/converse.md): arbitrary adaptive controls, Fourier fibers, tagged Choi test, moment rank
 - [Exact fibers](science/exact-fibers.md): exact query characterization and endpoints
 - [Topology](science/topology.md): graph coloring and the four-bit instance
+- [Signed search](science/signed-search.md): signed moment sweeps, calibrated search and precise fixed-sweep scope
+- [Sister proof](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/main/science/random_regrouping.md): full directional search frontier under static quadratic nuisance; different task and access model
 - [Interpretation](science/interpretation.md): physical scope and open questions
 - [Related work](references/RELATED_WORK.md): comparisons and attribution
 
 ## Reproducibility and learning
 
 - [Verification](verification/README.md): run commands and finite scope of checks
-- [Watrous bridge](learning/WATROUS_BRIDGE.md): educational anchor
+- [Childs bridge](learning/CHILDS_BRIDGE.md): shared educational anchor
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): supporting channel reference
 - [Learning milestones](learning/MILESTONES.md): intrinsic sequence
 
 No claim of hardware speedup or novelty priority follows merely from the query theorem. Finite tests are not substitutes for general proofs.

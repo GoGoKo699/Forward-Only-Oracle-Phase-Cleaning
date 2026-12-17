@@ -23,6 +23,9 @@ The runner stops with a nonzero exit status on a failed check. It locates the sc
 | Same script | Small even-degree covering fibers for 1–3 address bits; all 71 labeled graphs with a nonempty edge set on 2–4 vertices, comparing four-call coverage with three-colorability | Exact enumeration; numerical rank in this script |
 | [`verify_exact_bounds.py`](verify_exact_bounds.py) | Exact even/odd conditional moment rank and coverage inequalities on 14,448 fibers in the finite ranges below | Rational rank, exact integer coverage |
 | [`verify_phase_cleaning_fibers.py`](verify_phase_cleaning_fibers.py) | Four-bit, degree-two moment fibers at lengths 5–8, including a covering witness at length 8 | Exact integer enumeration |
+| [`verify_signed_search.py`](verify_signed_search.py) | Signed Walsh sums and Gram at four bits; degree-two arrays through 32 bits; all 16 marked cases and null at six phases with sampled quadratic nuisance; full physical routing and one-step success; modular calibration at 2–8 bits | Exact integer identities and finite seeded numerical checks |
+
+The signed-search checks do not independently prove randomized amplification or an unrestricted search lower bound. That proof and its complementary verification belong to the [sister repository](https://github.com/GoGoKo699/Phase-Uncertain-Search-Tradeoff/blob/main/science/random_regrouping.md).
 
 The rational-rank check includes the degree-zero, degree-one and full-Walsh boundaries. Its cases are:
 
